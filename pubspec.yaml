@@ -1,0 +1,38 @@
+name: ble_scanner_app
+description: A Flutter BLE scanner app with foreground service support
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  get: ^4.6.6
+
+  # BLE Dependencies
+  flutter_blue_plus: ^1.32.0
+
+  # Foreground Service
+  flutter_foreground_task: ^8.0.0
+
+  # Permissions
+  permission_handler: ^11.0.1
+  shared_preferences:
+
+  # Local Notifications
+#  flutter_local_notifications:
+
+  # Utils
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
